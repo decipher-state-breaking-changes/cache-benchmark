@@ -1,0 +1,6 @@
+# built binary
+/psl-cache-bench
+/cachebench
+# local witness cache (fetched via -cache-dir)
+/witness-cache/
+*.ids
